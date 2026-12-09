@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Kent Sydrein D. Fabunan, a BSIT student exploring web development, interface design, and IT fundamentals.">
+  <meta name="theme-color" content="#101114">
+  <title>Kent Sydrein D. Fabunan | IT Portfolio</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="shell header">
+    <a class="brand" href="#top" aria-label="Kent Fabunan, home"><span class="brand-mark" aria-hidden="true">KF</span><span>Kent Fabunan</span></a>
+    <nav aria-label="Main navigation"><a href="#work">Projects</a><a href="#about">About</a><a href="#skills">Skills</a></nav>
+  </header>
+  <main class="shell" id="main">
+    <section class="hero" aria-labelledby="name">
+      <div class="hero-copy">
+        <p class="label hero-label">Personal portfolio <span></span> BSIT student</p>
+        <h1 id="name">Kent Sydrein<br><span>D. Fabunan</span></h1>
+        <p class="hero-description">I’m a 21-year-old Information Technology student interested in how good design and practical code can make everyday tasks easier.</p>
+        <div class="hero-actions"><a class="button primary" href="#work">Explore projects</a><a class="button secondary" href="#about">About me</a></div>
+      </div>
+      <div class="hero-art">
+        <img src="./processor.webp" width="920" height="920" alt="" fetchpriority="high">
+        <span class="art-corner" aria-hidden="true"></span>
+      </div>
+    </section>
+
+    <section class="section" id="work" aria-labelledby="work-title">
+      <div class="section-head"><div><p class="label">Project lab</p><h2 id="work-title">Things to try<span>.</span></h2></div><p>Three interactive samples that explore the kinds of problems I’d like to solve in IT.</p></div>
+      <div class="projects">
+        <article class="card">
+          <div class="project-art planner" aria-hidden="true">
+            <div class="mini mini-planner"><span class="mini-title">Today’s plan</span><div class="mini-task"><i class="checked">✓</i><span>Review database notes</span></div><div class="mini-task"><i></i><span>Finish the wireframe</span></div><div class="mini-task"><i></i><span>Practice Git commands</span></div></div>
+          </div>
+          <div class="card-body"><p class="label">Web app demo</p><h3>Study Desk</h3><p>Add and check off study tasks. Your list stays in this browser between visits.</p><button class="demo-link" data-demo="planner-demo" type="button">Try Study Desk</button></div>
+        </article>
+        <article class="card">
+          <div class="project-art dashboard" aria-hidden="true">
+            <div class="mini mini-dashboard"><span class="mini-title">Focus hours</span><div class="mini-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="chart-ticks"><span>MON</span><span>SUN</span></div></div>
+          </div>
+          <div class="card-body"><p class="label">Data demo</p><h3>Focus Metrics</h3><p>Switch between two sample weeks to see how a dashboard turns study hours into a chart.</p><button class="demo-link" data-demo="metrics-demo" type="button">Try Focus Metrics</button></div>
+        </article>
+        <article class="card">
+          <div class="project-art network" aria-hidden="true">
+            <div class="mini mini-network"><span class="mini-title">Local network</span><div class="mini-topology"><span>PC</span><i></i><span>GW</span><i></i><span>DNS</span></div><span class="mini-online"><i></i> All links up</span></div>
+          </div>
+          <div class="card-body"><p class="label">Networking demo</p><h3>Network Lab</h3><p>Toggle a gateway and see how it affects a workstation’s simulated connection to DNS.</p><button class="demo-link" data-demo="network-demo" type="button">Try Network Lab</button></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div><p class="label">About me</p><h2 id="about-title">Hi, I’m Kent<span>.</span></h2></div>
+      <div><p>I’m studying for a Bachelor of Science in Information Technology. I’m drawn to the mix of creativity and problem solving in IT, from sketching a page layout to figuring out why a feature behaves differently than expected.</p><p>I’m exploring web development, UI design, and how computers talk to each other. I enjoy tinkering with small tools, trying out interface ideas, and breaking a problem down until I can explain how it works.</p></div>
+    </section>
+
+    <section class="section skills" id="skills" aria-labelledby="skills-title">
+      <div class="section-head"><div><p class="label">Learning toolkit</p><h2 id="skills-title">What I’m exploring<span>.</span></h2></div></div>
+      <div class="skill-grid">
+        <article><h3>Web development</h3><p>Building pages that work across screen sizes and adding useful interactions.</p><ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul></article>
+        <article><h3>Design &amp; workflow</h3><p>Sketching layouts, checking how they feel to use, and keeping track of changes.</p><ul class="tags"><li>Wireframing</li><li>Accessibility</li><li>Git</li></ul></article>
+        <article><h3>IT foundations</h3><p>Understanding how data is stored and how devices communicate on a network.</p><ul class="tags"><li>SQL basics</li><li>Networking</li><li>Troubleshooting</li></ul></article>
+      </div>
+    </section>
+  </main>
+  <footer class="shell footer"><div><span class="brand-mark" aria-hidden="true">KF</span><span>Kent Sydrein D. Fabunan</span></div><a href="#top">Back to top</a></footer>
+
+  <dialog id="planner-demo" aria-labelledby="planner-title">
+    <div class="dialog-head"><div><p class="label">Web app demo</p><h2 id="planner-title">Study Desk</h2></div><form method="dialog"><button class="close" aria-label="Close Study Desk" autofocus>×</button></form></div>
+    <p>Your tasks are saved in this browser when local storage is available.</p>
+    <form id="task-form"><label for="task-input">New study task</label><div class="task-input-row"><input id="task-input" required maxlength="80" placeholder="e.g. Review SQL joins"><button class="button primary" type="submit">Add task</button></div></form>
+    <ul class="task-list" id="task-list"></ul><p id="task-summary" aria-live="polite"></p>
+  </dialog>
+  <dialog id="metrics-demo" aria-labelledby="metrics-title">
+    <div class="dialog-head"><div><p class="label">Data demo</p><h2 id="metrics-title">Focus Metrics</h2></div><form method="dialog"><button class="close" aria-label="Close Focus Metrics" autofocus>×</button></form></div>
+    <p>Compare daily study hours using sample data.</p>
+    <label for="week">Sample week</label><select id="week"><option value="0">Week A</option><option value="1">Week B</option></select>
+    <ul class="metrics-list" id="metrics-chart" aria-label="Daily study hours"></ul><p id="metrics-total" aria-live="polite"></p>
+  </dialog>
+  <dialog id="network-demo" aria-labelledby="network-title">
+    <div class="dialog-head"><div><p class="label">Networking demo</p><h2 id="network-title">Network Lab</h2></div><form method="dialog"><button class="close" aria-label="Close Network Lab" autofocus>×</button></form></div>
+    <p>The workstation routes through its gateway to reach a DNS server outside its local network.</p>
+    <ol class="topology" aria-label="Simulated network path"><li>Workstation</li><li id="gateway" data-online="true">Gateway</li><li>DNS server</li></ol>
+    <button class="button secondary" id="gateway-toggle" type="button" aria-pressed="true">Gateway power</button><p id="network-status" aria-live="polite">Gateway online. DNS server is reachable.</p>
+  </dialog>
+</body>
+</html>
